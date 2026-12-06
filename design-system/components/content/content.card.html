@@ -1,0 +1,21 @@
+<!-- @dsCard group="Components" viewport="700x400" name="Content" subtitle="Eyebrow, Tag, ResidentCard, JourneyStep, FaqItem" -->
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>body{background:var(--paper);padding:22px;margin:0}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;color:var(--gray);font-weight:500;width:100%;margin-top:4px}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="root"></div>
+<script type="text/babel">
+const { Eyebrow, Tag, StepPill, ResidentCard } = window.MsakinAsbarDesignSystem_adf259;
+function Card(){ return (<>
+<div className="col" style={{gap:12}}>
+<div className="row"><Eyebrow number="01">خدماتنا</Eyebrow><Eyebrow variant="pill">مساكن أسبار · راحتهم مسؤوليتنا</Eyebrow><Eyebrow variant="red">تفاصيل صغيرة. وراحة أكبر.</Eyebrow><Tag>غرف مجهّزة</Tag><Tag variant="outline">إسكان</Tag><StepPill>01 / 02</StepPill></div>
+<div style={{display:'grid',gridTemplateColumns:'repeat(4,1fr)',gap:8}}>
+<ResidentCard tone="locker" icon="locker" index="01" title={<>خزانة<br/>لأغراضه.</>}>مساحة خاصة للملابس والمتعلقات.</ResidentCard>
+<ResidentCard tone="bed" icon="bed" index="02" title={<>سرير مجهّز.<br/>ونوم مريح.</>}>راحة بعد يوم العمل.</ResidentCard>
+<ResidentCard tone="shared" icon="sofa" index="03" title={<>مساحة للقاء.<br/>ووقت للراحة.</>}>جلسات مشتركة للراحة والتواصل.</ResidentCard>
+<ResidentCard tone="care" icon="shield-check" index="04" title={<>عناية بالمكان.<br/>كل يوم.</>}>نظافة وصيانة ومتابعة.</ResidentCard>
+</div></div></>); }
+ReactDOM.createRoot(document.getElementById('root')).render(<Card/>);
+</script></body></html>

@@ -45,6 +45,9 @@ jobs:
             tmp/**
             output/**
             generated_images/**
+            design-system/**
+            CLAUDE.md
+            .claude/**
             SEO-NOTES.md
             vercel.json
             .vercelignore
