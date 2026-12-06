@@ -1,0 +1,50 @@
+:root{
+--font-lyon:"Lyon Arabic Display";
+--font:"Aspar Numerals","Lyon Arabic Display","Thmanyah Serif Display",Tahoma,serif;
+--font-heading:var(--font);--font-body:var(--font);
+--fw-light:300;/* @kind font */
+--fw-body:500;/* @kind font */
+--fw-control:700;/* @kind font */
+--fw-h2:800;/* @kind font */
+--fw-heading:900;/* @kind font */
+
+/* Size scale — exact values from the site (1.1× steps) */
+--fs-10:10px;/* @kind font */
+--fs-11:11px;/* @kind font */
+--fs-12:12px;/* @kind font */
+--fs-13:13px;/* @kind font */
+--fs-14:14.2px;/* @kind font */
+--fs-15:15.3px;/* @kind font */
+--fs-16:16.5px;/* @kind font */
+--fs-18:17.7px;/* @kind font */
+--fs-19:18.9px;/* @kind font */
+--fs-20:20.1px;/* @kind font */
+--fs-21:21.2px;/* @kind font */
+--fs-24:24.8px;/* @kind font */
+--fs-27:27.5px;/* @kind font */
+--fs-33:33px;/* @kind font */
+--fs-38:38.5px;/* @kind font */
+--fs-46:46.2px;/* @kind font */
+--fs-64:63.8px;/* @kind font */
+
+--fs-h1:clamp(48.4px,4.9vw,85.8px);/* @kind font */
+--lh-h1:1.5;/* @kind font */
+
+--fs-h2:clamp(35.2px,3.6vw,57.2px);/* @kind font */
+--lh-h2:1.55;/* @kind font */
+
+--fs-h3:33px;/* @kind font */
+--lh-h3:1.6;/* @kind font */
+
+--fs-closing:clamp(44px,8.2vw,132px);/* @kind font */
+
+--fs-body:18.9px;/* @kind font */
+--lh-body:1.9;/* @kind font */
+--lh-relaxed:2.1;/* @kind font */
+
+--fs-lead:21.2px;/* @kind font */
+--fs-small:15.3px;/* @kind font */
+--fs-caption:13px;/* @kind font */
+--fs-micro:12px;/* @kind font */
+
+}

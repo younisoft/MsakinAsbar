@@ -1,0 +1,13 @@
+/* Lyon Arabic Display — primary face for headings, body and controls (from repo assets/fonts) */
+@font-face{font-family:"Lyon Arabic Display";font-style:normal;font-weight:300;font-display:swap;src:url("/assets/fonts/lyon-arabic-display-light.otf") format("opentype")}
+@font-face{font-family:"Lyon Arabic Display";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/lyon-arabic-display-regular.otf") format("opentype")}
+@font-face{font-family:"Lyon Arabic Display";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/lyon-arabic-display-medium.otf") format("opentype")}
+@font-face{font-family:"Lyon Arabic Display";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/lyon-arabic-display-bold.otf") format("opentype")}
+@font-face{font-family:"Lyon Arabic Display";font-style:normal;font-weight:900;font-display:swap;src:url("/assets/fonts/lyon-arabic-display-black.otf") format("opentype")}
+/* Alexandria, scoped to digits only — "Aspar Numerals" */
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/alexandria-400.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/alexandria-500.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/alexandria-600.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/alexandria-700.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:800;font-display:swap;src:url("/assets/fonts/alexandria-800.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}
+@font-face{font-family:"Aspar Numerals";font-style:normal;font-weight:900;font-display:swap;src:url("/assets/fonts/alexandria-900.ttf") format("truetype");unicode-range:U+0030-0039,U+0660-0669,U+06F0-06F9}

@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Forms" subtitle="Field, PlanChoice, ServiceCheck" -->
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>body{background:var(--paper);padding:22px;margin:0}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;color:var(--gray);font-weight:500;width:100%;margin-top:4px}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="root"></div>
+<script type="text/babel">
+const { Field, PlanChoice, ServiceCheck } = window.MsakinAsbarDesignSystem_adf259;
+function Card(){ return (<>
+<div style={{background:'#fff',borderRadius:20,padding:22,boxShadow:'var(--sh-card)'}}>
+<div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:15}}><Field label="أين يقع مشروعك؟" placeholder="المدينة أو موقع العمل"/><Field label="كم عدد أفراد فريقك؟" type="number" placeholder="مثال: 50"/></div>
+<div style={{display:'grid',gridTemplateColumns:'repeat(4,1fr)',gap:7,margin:'18px 0'}}><PlanChoice icon="home" label="الإسكان" defaultChecked/><PlanChoice icon="bus" label="النقل"/><PlanChoice icon="meal" label="الإعاشة"/><PlanChoice icon="shield-check" label="إدارة المرافق"/></div>
+<div style={{display:'grid',gridTemplateColumns:'repeat(4,1fr)',gap:10}}><ServiceCheck label="الإسكان" defaultChecked/><ServiceCheck label="النقل"/><ServiceCheck label="الإعاشة"/><ServiceCheck label="إدارة المرافق"/></div>
+</div></>); }
+ReactDOM.createRoot(document.getElementById('root')).render(<Card/>);
+</script></body></html>
