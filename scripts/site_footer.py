@@ -2,7 +2,7 @@
 def render_footer(lang='ar'):
     ar = lang == 'ar'
     home = '/' if ar else '/en/'
-    links = [(home+'#contact', 'تواصل معنا' if ar else 'Contact us'), ('/assets/aspar-profile.pdf?v=20261104', 'ملف الشركة التعريفي' if ar else 'Company profile'), (home+'#services', 'خدماتنا' if ar else 'Our services'), (home+'#faq', 'الأسئلة الشائعة' if ar else 'Frequently asked questions'), (home+'guides/choosing-worker-accommodation/', 'دليل اختيار السكن' if ar else 'Accommodation guide'), (home+'terms/', 'الشروط والأحكام' if ar else 'Terms and conditions'), (home+'privacy/', 'سياسة الخصوصية' if ar else 'Privacy policy'), (home+'cancellation-policy/', 'سياسة الإلغاء' if ar else 'Cancellation policy')]
+    links = [(home+'#contact', 'تواصل معنا' if ar else 'Contact us'), ('/assets/aspar-profile.pdf?v=20261226', 'ملف الشركة التعريفي' if ar else 'Company profile'), (home+'#services', 'خدماتنا' if ar else 'Our services'), (home+'#faq', 'الأسئلة الشائعة' if ar else 'Frequently asked questions'), (home+'guides/choosing-worker-accommodation/', 'دليل اختيار السكن' if ar else 'Accommodation guide'), (home+'terms/', 'الشروط والأحكام' if ar else 'Terms and conditions'), (home+'privacy/', 'سياسة الخصوصية' if ar else 'Privacy policy'), (home+'cancellation-policy/', 'سياسة الإلغاء' if ar else 'Cancellation policy')]
     nav = ''.join(f'<a href="{url}">{label}</a>' for url,label in links)
     social_accounts = [
         ('LinkedIn', 'https://www.linkedin.com/in/msakin-asbar-85256b44a/', '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m4 0v-7m0 3a3 3 0 0 1 6 0v4"/><circle cx="7" cy="7" r=".7" fill="currentColor" stroke="none"/>'),

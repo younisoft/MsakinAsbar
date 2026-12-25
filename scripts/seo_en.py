@@ -31,7 +31,7 @@ PAGES = [
         "slug": "worker-accommodation", "name": "Worker accommodation for companies", "type": "Service",
         "title": "Worker Accommodation for Companies | Aspar Residences",
         "description": "Furnished worker accommodation with optional transport, catering and facilities management from Aspar Residences. Share your site and headcount to get a quote that fits your team.",
-        "image": "room-red-bedding.webp", "alt": "Worker accommodation room with bunk beds and lockers",
+        "image": "room-red-bedding.webp?v=asbar-2", "alt": "Worker accommodation room with bunk beds and lockers",
         "intro": "A place worthy of your team. We provide worker accommodation for companies, with furnished rooms and ongoing operations, and arrange services around your project location, headcount and length of stay.",
         "sections": [
             ("Housing that fits your team’s day", "Choosing accommodation starts with the nature of the work. Project location, shift times and length of stay all shape what you need. Share these details and we will review the right options and furnishings before operations are agreed."),
@@ -95,7 +95,7 @@ PAGES = [
         "slug": "choosing-worker-accommodation", "name": "Guide to choosing worker accommodation", "type": "Article",
         "title": "How to Choose Worker Accommodation for Your Company | Aspar Residences Guide",
         "description": "A practical guide to choosing worker accommodation: location, rooms, transport, catering, cleaning and contract scope. A clear checklist to help your company compare housing offers.",
-        "image": "room-red-bedding.webp", "alt": "Bunk beds and lockers in a furnished residence room",
+        "image": "room-red-bedding.webp?v=asbar-2", "alt": "Bunk beds and lockers in a furnished residence room",
         "intro": "Housing is a decision that shapes your team’s day. Before comparing prices, compare what the service includes and how well it fits the work site and project schedule.",
         "sections": [
             ("Start with location and working hours", "Write down the project location and shift times first. Review the route between accommodation and work and discuss travel times with the provider. Distance on a map alone does not show access details or daily transport needs."),
