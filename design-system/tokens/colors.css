@@ -1,0 +1,22 @@
+:root{
+/* Brand */
+--red:#f43229;--red-hover:#d72b22;--red-deep:#bd2922;--red-link:#d63028;--red-eyebrow:#b72b24;--red-tint:#fff0ee;
+--apple:#c7d92c;--apple-soft:#f0f3d9;
+/* Ink + paper */
+--ink:#1d2927;--ink-hover:#354440;--ink-legacy:#17191b;--life-green:#293d34;
+--paper:#f8f8f3;--cream:#f5f3eb;--footer-bg:#f5f3ee;--white:#ffffff;
+--gray:#69716a;--gray-muted:#78826e;--gray-soft:#8b947f;
+--line:#dde2d8;--line-soft:#e1e5dc;--line-footer:#dcd9d1;
+/* Sage / olive family */
+--sage-50:#f1f4e7;--sage-100:#f0f3e7;--sage-150:#edf0e7;--sage-200:#e9eddc;--sage-250:#ecefe2;--sage-300:#e8eccf;
+--olive-300:#aaba5f;--olive-400:#899e51;--olive-500:#758244;--olive-600:#687650;--olive-700:#536044;--olive-800:#435126;--focus:#536626;
+--num-ghost:#e1e6d9;--num-muted:#b7c2aa;
+/* Amenity card pairs */
+--locker-bg:#e8efdc;--locker-fg:#40553a;--bed-bg:#d8e1b7;--bed-fg:#344524;--shared-bg:#f7e8d8;--shared-fg:#865438;--care-bg:#e35240;--care-fg:#ffffff;
+/* Semantic aliases */
+--text-body:var(--ink);--text-muted:var(--gray);--text-on-dark:#ffffff;--text-on-dark-muted:#aab6a5;
+--surface-page:var(--paper);--surface-hero:var(--cream);--surface-card:#ffffff;--surface-tint:var(--sage-150);--surface-panel:var(--sage-200);--surface-dark:var(--ink);--surface-input:#fafbf7;
+--border-card:#e5e9df;--border-input:#e0e5da;
+--accent:var(--red);--accent-hover:var(--red-hover);--accent-secondary:var(--apple);
+--selected-bg:#f1f4dc;--selected-border:var(--olive-300);--selected-fg:var(--olive-800);
+}

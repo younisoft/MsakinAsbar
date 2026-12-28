@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-page);color:var(--text-body);font-family:var(--font);font-size:var(--fs-body);font-weight:500;line-height:var(--lh-body);font-variant-numeric:lining-nums tabular-nums}
+h1,h2,h3,h4{font-family:var(--font-heading);font-weight:900;margin:0}
+h1{font-size:var(--fs-h1);line-height:var(--lh-h1)}h2{font-size:var(--fs-h2);line-height:var(--lh-h2)}h3{font-size:var(--fs-h3);line-height:var(--lh-h3)}
+p{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:var(--red)}
+button,input,select,textarea{font:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--focus);outline-offset:5px}
+/* English pages (en.css): Latin needs shorter line-heights than Arabic */
+html[lang="en"] body{line-height:1.6}
+html[lang="en"] body p,html[lang="en"] body li,html[lang="en"] body summary,html[lang="en"] body label{line-height:1.6!important}
+html[lang="en"] body h1,html[lang="en"] body h2,html[lang="en"] body h3{line-height:1.12!important;letter-spacing:-.015em}

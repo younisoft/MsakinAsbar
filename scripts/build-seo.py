@@ -185,6 +185,10 @@ def pages(lang):
     return PAGES if lang == "ar" else EN.PAGES
 
 
+# Msakin Asbar Design System tokens (tokens.css, built from design-system/tokens/) load first on every page.
+TOKENS_CSS = '<link rel="stylesheet" href="/tokens.css?v=1">'
+
+
 def footer_styles(html):
     if 'href="/footer.css' not in html:
         html = html.replace("</head>", '<link rel="stylesheet" href="/footer.css?v=7">\n</head>', 1)
@@ -250,10 +254,10 @@ def build_page(p, lang="ar"):
     other = ('/en' if ar else '') + page_url(p)
     if ar:
         t = dict(skip="انتقل إلى المحتوى", home_label="مساكن أسبار — الرئيسية", menu="القائمة الرئيسية", services="خدماتنا", about="عن أسبار", quote="اطلب عرضك", breadcrumb="مسار التصفح", home="الرئيسية", kicker='دليل للشركات' if p['type'] == 'Article' else 'خدماتنا', cta="جهّز احتياج فريقك ←", faq_title='أسئلة عن ' + ('اختيار السكن' if p['type'] == 'Article' else p['name']), before="قبل طلب العرض", before_sub="تفاصيل بسيطة. وعرض أوضح.", contact="تواصل مع فريقنا", related_kicker="شريك واحد. خدمات مترابطة.", related="اكتشف خدمات مساكن أسبار", guide_link="دليل اختيار سكن العمالة للشركات ←", footer="مساكن أسبار · راحتهم مسؤوليتنا.", back="العودة للرئيسية ←", switch='<a href="' + other + '" hreflang="en" lang="en">English</a>', site=NAME)
-        css = '<link rel="stylesheet" href="/typography.css?v=numerals-1"><link rel="stylesheet" href="/seo-pages.css?v=2">'
+        css = TOKENS_CSS + '<link rel="stylesheet" href="/typography.css?v=numerals-1"><link rel="stylesheet" href="/seo-pages.css?v=2">'
     else:
         t = dict(U, kicker=U['guide_kicker'] if p['type'] == 'Article' else U['services_kicker'], faq_title=U['faq_about'] + ' ' + (U['faq_guide'] if p['type'] == 'Article' else p['name'][0].lower() + p['name'][1:]), switch='<a href="' + other + '" hreflang="ar" lang="ar" aria-label="' + U['switch_label'] + '">' + U['switch'] + '</a>', site=EN.NAME)
-        css = '<link rel="stylesheet" href="/typography.ltr.css?v=en-1"><link rel="stylesheet" href="/seo-pages.ltr.css?v=en-2"><link rel="stylesheet" href="/en.css?v=1">'
+        css = TOKENS_CSS + '<link rel="stylesheet" href="/typography.ltr.css?v=en-1"><link rel="stylesheet" href="/seo-pages.ltr.css?v=en-2"><link rel="stylesheet" href="/en.css?v=1">'
     html = f"""<!DOCTYPE html>
 <html lang="{lang}" dir="{'rtl' if ar else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {metadata(p['title'], p['description'], page_url(p), share=p['slug'], article=p['type'] == 'Article', alt=p['name'] + ' — ' + t['site'], lang=lang)}
@@ -289,7 +293,7 @@ def build_legal(p, lang="ar"):
     other = ('/en' if ar else '') + path
     switch = (f'<a href="{other}" hreflang="en" lang="en">English</a>' if ar
               else f'<a href="{other}" hreflang="ar" lang="ar" aria-label="{EN.UI["switch_label"]}">{EN.UI["switch"]}</a>')
-    css = ('<link rel="stylesheet" href="/typography.css?v=numerals-1"><link rel="stylesheet" href="/seo-pages.css?v=2">' if ar
+    css = TOKENS_CSS + ('<link rel="stylesheet" href="/typography.css?v=numerals-1"><link rel="stylesheet" href="/seo-pages.css?v=2">' if ar
            else '<link rel="stylesheet" href="/typography.ltr.css?v=en-1"><link rel="stylesheet" href="/seo-pages.ltr.css?v=en-2"><link rel="stylesheet" href="/en.css?v=1">')
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t['home'], "item": home}, {"@type": "ListItem", "position": 2, "name": p['name'], "item": url}]}
     webpage = {"@type": "WebPage", "@id": url + '#webpage', "url": url, "name": p['title'], "description": p['description'], "inLanguage": lang, "dateModified": LEGAL.UPDATED, "publisher": {"@id": ORIGIN + '/#organization'}}
