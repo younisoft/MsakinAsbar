@@ -9,9 +9,9 @@ function closeMenu(){mobileMenu.hidden=true;menuButton.setAttribute('aria-expand
 menuButton.addEventListener('click',()=>{const opened=mobileMenu.hidden;mobileMenu.hidden=!opened;menuButton.setAttribute('aria-expanded',String(opened));menuButton.setAttribute('aria-label',opened?'إغلاق القائمة':'فتح القائمة')});
 mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});document.querySelector('#year').textContent=new Date().getFullYear();
 const photos=[
-{file:'assets/room.jpg',alt:'غرفة سكن مجهزة بأسرّة وخزائن في مساكن أسبار',kicker:'01 / غرف مجهزة',title:'مساحة للراحة بعد يوم طويل.',copy:'أسرّة وخزائن وغرف مفروشة، مع العناية بالتنظيم والتهوية وسهولة الاستخدام.'},
-{file:'assets/kitchen.jpg',alt:'المطبخ المركزي بمساكن أسبار وتجهيزات إعداد الوجبات',kicker:'02 / المطبخ المركزي',title:'عناية تبدأ من إعداد الوجبة.',copy:'مساحات مجهّزة لإعداد الوجبات، مع الاهتمام بالنظافة وسلامة الأغذية.'},
-{file:'assets/lounge.jpg',alt:'مساحة مشتركة للجلوس في مساكن أسبار',kicker:'03 / المساحات المشتركة',title:'مكان للقاء، ومساحة للانتماء.',copy:'مساحات مشتركة للراحة والتجمع والأنشطة اليومية، بحسب مرافق كل موقع.'},
+{file:'assets/room-red-bedding.webp?v=asbar-2',alt:'غرفة سكن مجهزة بأسرّة وخزائن في مساكن أسبار',kicker:'01 / غرف مجهزة',title:'مساحة للراحة بعد يوم طويل.',copy:'أسرّة وخزائن وغرف مفروشة، مع العناية بالتنظيم والتهوية وسهولة الاستخدام.'},
+{file:'assets/kitchen.jpg?v=asbar-3',alt:'المطبخ المركزي بمساكن أسبار وتجهيزات إعداد الوجبات',kicker:'02 / المطبخ المركزي',title:'عناية تبدأ من إعداد الوجبة.',copy:'مساحات مجهّزة لإعداد الوجبات، مع الاهتمام بالنظافة وسلامة الأغذية.'},
+{file:'assets/lounge.jpg?v=asbar-3',alt:'مساحة مشتركة للجلوس في مساكن أسبار',kicker:'03 / المساحات المشتركة',title:'مكان للقاء، ومساحة للانتماء.',copy:'مساحات مشتركة للراحة والتجمع والأنشطة اليومية، بحسب مرافق كل موقع.'},
 {file:'assets/corridor.jpg',alt:'ممر مضاء ومنظم يربط غرف مساكن أسبار',kicker:'04 / المرافق والممرات',title:'تفاصيل عملية، في كل مساحة.',copy:'مرافق منظمة مع متابعة للنظافة والصيانة للحفاظ على جاهزية السكن.'}
 ];
 let currentPhoto=0;

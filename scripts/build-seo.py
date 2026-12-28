@@ -38,7 +38,7 @@ PAGES = [
         "slug": "worker-transport", "name": "نقل العمالة", "type": "Service",
         "title": "نقل العمالة بين السكن والعمل | مساكن أسبار",
         "description": "تنظيم نقل العمالة بين السكن ومواقع العمل وفق الورديات والخطة المتفق عليها. تعرّف على خدمة النقل من مساكن أسبار واطلب عرضًا لمشروعك.",
-        "image": "team.webp", "alt": "فريق العمالة وحافلة النقل من بروفايل أسبار",
+        "image": "team.webp?v=asbar-4", "alt": "فريق العمل يصعد إلى حافلة مساكن أسبار",
         "intro": "يومهم يبدأ براحة. ننظّم الرحلات بين السكن والعمل وفق مواعيد فريقك، ونربط تفاصيل النقل بخطة تشغيل واضحة ومتفق عليها.",
         "sections": [
             ("رحلات تبدأ من احتياج المشروع", "قبل ترتيب النقل، نحتاج إلى معرفة موقع السكن وموقع العمل وعدد الأفراد. المسار اليومي ونقاط التجمع ومواعيد الدخول والخروج عناصر تساعد في تحديد خطة الرحلات المناسبة، بدل الاعتماد على تقدير عام."),
@@ -54,7 +54,7 @@ PAGES = [
         "slug": "worker-catering", "name": "إعاشة العمالة", "type": "Service",
         "title": "إعاشة العمالة وتنظيم الوجبات | مساكن أسبار",
         "description": "خدمة إعاشة العمالة بوجبات متنوعة ومواعيد تناسب المشروع، مع العناية بسلامة الغذاء. حدّد عدد الأفراد والورديات واطلب عرضك من مساكن أسبار.",
-        "image": "kitchen.webp", "alt": "المطبخ المركزي وتجهيزات إعداد الوجبات",
+        "image": "kitchen.webp?v=asbar-3", "alt": "المطبخ المركزي وتجهيزات إعداد الوجبات",
         "intro": "عناية في كل وجبة. نرتّب الإعاشة ووجبات فريقك بمواعيد تناسب طبيعة المشروع، مع العناية بسلامة الغذاء وتوضيح نطاق الخدمة من البداية.",
         "sections": [
             ("وجبات ضمن يوم عمل واضح", "تبدأ خطة الإعاشة بعدد الأفراد ومواعيد العمل. أوقات الوجبات ومكان تقديمها وعدد الوجبات المطلوبة يوميًا تساعدنا على مراجعة الخدمة المناسبة. شاركنا احتياجك الفعلي حتى يعكس العرض تفاصيل مشروعك."),
@@ -70,7 +70,7 @@ PAGES = [
         "slug": "facilities-management", "name": "إدارة مرافق سكن العمالة", "type": "Service",
         "title": "إدارة مرافق سكن العمالة والنظافة والصيانة | مساكن أسبار",
         "description": "نظافة وصيانة وإشراف ومتابعة ملاحظات سكن العمالة من مساكن أسبار. تعرّف على إدارة المرافق وحدّد نطاق الخدمة الذي يحتاجه موقعك.",
-        "image": "facilities-management.webp", "alt": "ممرات السكن مع تجهيزات السلامة ومخرج الطوارئ",
+        "image": "facilities-management.webp?v=asbar-6", "alt": "ممرات السكن مع تجهيزات السلامة ومخرج الطوارئ",
         "intro": "التفاصيل علينا. نتابع النظافة والصيانة والإشراف وملاحظات التشغيل، لنحافظ على جاهزية مرافق السكن بحسب النطاق المتفق عليه.",
         "sections": [
             ("إدارة تبدأ بمعرفة الموقع", "لكل سكن تفاصيله: الغرف، الممرات والمرافق المشتركة. نراجع احتياج الموقع والخدمات المطلوبة قبل الاتفاق على نطاق إدارة المرافق، حتى تكون مهام التشغيل واضحة لفريقك وفريقنا."),
@@ -113,7 +113,7 @@ ORG = {"@type": "Organization", "@id": ORIGIN + "/#organization", "name": NAME,
        "slogan": "راحتهم مسؤوليتنا",
        "url": ORIGIN + "/",
        "logo": {"@type": "ImageObject", "url": ORIGIN + "/assets/logo-transparent.png", "width": 752, "height": 752},
-       "image": ORIGIN + "/assets/share/home.jpg",
+       "image": ORIGIN + "/assets/share/home.jpg?v=asbar-3",
        "legalName": LEGAL.LEGAL_NAME,
        "identifier": [{"@type": "PropertyValue", "propertyID": "Saudi Commercial Registration", "value": LEGAL.CR},
                       {"@type": "PropertyValue", "propertyID": "Saudi Unified Number", "value": LEGAL.UNIFIED}],
@@ -144,9 +144,9 @@ def alternates(path):
 def metadata(title, description, path="/", share="home", article=False, alt=None, lang="ar"):
     url = ORIGIN + PREFIX[lang] + path
     if lang == "ar":
-        image = "https://aspar-residences.vercel.app/assets/share/aspar-social-lyon.jpg"
+        image = "https://aspar-residences.vercel.app/assets/share/aspar-social-lyon.jpg?v=asbar-3"
     else:
-        image = f"{ORIGIN}/assets/share/en-{share}.jpg?v={UPDATED.replace('-', '')}"
+        image = f"{ORIGIN}/assets/share/en-{share}.jpg?v=asbar-{6 if share == 'facilities-management' else 4 if share == 'worker-transport' else 3}"
     alt = escape(alt or title, quote=True)
     site = NAME if lang == "ar" else EN.NAME
     locale, other = ("ar_SA", "en_US") if lang == "ar" else ("en_US", "ar_SA")
@@ -217,7 +217,7 @@ def build_home(lang="ar"):
     html = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', html, flags=re.S)
     html = re.sub(r'<link rel="icon" type="image/svg\+xml" href="data:[^"]*">\s*', '', html)
     graph = [org, {"@type": "WebSite", "@id": base + '#website', "url": base, "name": org["name"], "inLanguage": lang, "publisher": {"@id": ORIGIN + '/#organization'}},
-             {"@type": "WebPage", "@id": base + '#webpage', "url": base, "name": title, "inLanguage": lang, "isPartOf": {"@id": base + '#website'}, "about": {"@id": ORIGIN + '/#organization'}, "dateModified": UPDATED, "primaryImageOfPage": {"@type": "ImageObject", "url": ORIGIN + '/assets/share/' + ('home' if lang == 'ar' else 'en-home') + '.jpg', "width": 1200, "height": 630}},
+             {"@type": "WebPage", "@id": base + '#webpage', "url": base, "name": title, "inLanguage": lang, "isPartOf": {"@id": base + '#website'}, "about": {"@id": ORIGIN + '/#organization'}, "dateModified": UPDATED, "primaryImageOfPage": {"@type": "ImageObject", "url": ORIGIN + '/assets/share/' + ('home' if lang == 'ar' else 'en-home') + '.jpg?v=asbar-3', "width": 1200, "height": 630}},
              {"@type": "ItemList", "name": list_name, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": ORIGIN + PREFIX[lang] + page_url(p)} for i, p in enumerate(pages(lang)[:4])]}]
     html = html.replace('</head>', json_ld(graph) + '\n</head>', 1)
     html = re.sub(r'<!-- services-links:start -->.*?<!-- services-links:end -->', '', html, flags=re.S)
@@ -243,7 +243,7 @@ def build_page(p, lang="ar"):
     if p['type'] == 'Service':
         entity.update({"serviceType": p['name'], "provider": {"@id": ORIGIN + '/#organization'}})
     else:
-        entity.update({"headline": p['name'], "author": {"@id": ORIGIN + '/#organization'}, "publisher": {"@id": ORIGIN + '/#organization'}, "image": ORIGIN + '/assets/share/' + ('' if ar else 'en-') + p['slug'] + '.jpg', "datePublished": "2026-10-27", "dateModified": UPDATED, "mainEntityOfPage": url})
+        entity.update({"headline": p['name'], "author": {"@id": ORIGIN + '/#organization'}, "publisher": {"@id": ORIGIN + '/#organization'}, "image": ORIGIN + '/assets/share/' + ('' if ar else 'en-') + p['slug'] + '.jpg?v=asbar-3', "datePublished": "2026-10-27", "dateModified": UPDATED, "mainEntityOfPage": url})
     sections = ''.join(f'<section><h2>{escape(h)}</h2><p>{escape(t)}</p></section>' for h, t in p['sections'])
     faq = ''.join(f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q, a in p['faq'])
     checks = ''.join(f'<li>{escape(c)}</li>' for c in p['checks'])

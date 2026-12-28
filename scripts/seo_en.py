@@ -47,7 +47,7 @@ PAGES = [
         "slug": "worker-transport", "name": "Worker transport", "type": "Service",
         "title": "Worker Transport Between Housing and Work Sites | Aspar Residences",
         "description": "Organized staff transport between accommodation and work sites, aligned with shifts and the agreed plan. Learn about Aspar Residences transport and request a quote for your project.",
-        "image": "team.webp", "alt": "Workers and an Aspar Residences transport bus",
+        "image": "team.webp?v=asbar-4", "alt": "Workers boarding an Asbar Residences shuttle",
         "intro": "Their day starts at ease. We organize trips between accommodation and work around your team’s schedule, and tie transport into a clear, agreed operating plan.",
         "sections": [
             ("Trips that start from your project’s needs", "Before arranging transport, we need the accommodation location, work sites and headcount. Daily routes, pick-up points and start and finish times help define the right trip plan, rather than relying on a general estimate."),
@@ -63,7 +63,7 @@ PAGES = [
         "slug": "worker-catering", "name": "Worker catering", "type": "Service",
         "title": "Worker Catering and Meal Planning | Aspar Residences",
         "description": "Workforce catering with varied meals at times that suit your project, with attention to food safety. Share your headcount and shifts to get a quote from Aspar Residences.",
-        "image": "kitchen.webp", "alt": "Central kitchen and meal preparation equipment",
+        "image": "kitchen.webp?v=asbar-3", "alt": "Central kitchen and meal preparation equipment",
         "intro": "Care in every meal. We arrange catering for your team at times that suit the project, with attention to food safety and a clear scope of service from the start.",
         "sections": [
             ("Meals within a clear working day", "A catering plan starts with headcount and working hours. Meal times, where meals are served and how many are needed per day help us define the right service. Share your actual needs so the offer reflects your project."),
@@ -79,7 +79,7 @@ PAGES = [
         "slug": "facilities-management", "name": "Worker accommodation facilities management", "type": "Service",
         "title": "Facilities Management for Worker Accommodation | Aspar Residences",
         "description": "Cleaning, maintenance, supervision and issue tracking for worker accommodation from Aspar Residences. Learn about facilities management and define the scope your site needs.",
-        "image": "facilities-management.webp", "alt": "Residence corridor with safety equipment and an emergency exit",
+        "image": "facilities-management.webp?v=asbar-6", "alt": "Residence corridor with safety equipment and an emergency exit",
         "intro": "We take care of the details. We handle cleaning, maintenance, supervision and operational follow-up to keep accommodation facilities ready, within the agreed scope.",
         "sections": [
             ("Management that starts with knowing the site", "Every residence has its own details: rooms, corridors and shared facilities. We review the site and the services needed before agreeing the scope of facilities management, so tasks are clear to your team and ours."),

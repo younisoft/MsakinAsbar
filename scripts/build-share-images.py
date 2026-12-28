@@ -36,7 +36,7 @@ CARDS = {
 }
 
 EN_CARDS = {
-    "home": ("Aspar Residences", ["Their comfort,", "our <em>responsibility.</em>"],
+    "home": ("Asbar Residences", ["Their comfort,", "our <em>responsibility.</em>"],
              "Housing · Transport · Catering · Facilities", "room-red-bedding.jpg"),
     "worker-accommodation": ("Our services", ["Worker", "accommodation <em>for companies</em>"],
                              "Furnished rooms and organized operations, one partner", "room-red-bedding.jpg"),

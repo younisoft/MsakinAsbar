@@ -13,6 +13,9 @@ NSGraphicsContext.saveGraphicsState()
 NSGraphicsContext.current=NSGraphicsContext(bitmapImageRep:bitmap)
 let image=NSImage(contentsOfFile:root+"/generated_images/exec-81d25570-783f-424a-be86-5d2910ea2dd8.png")!
 image.draw(in:NSRect(x:0,y:0,width:1200,height:630))
+NSColor(srgbRed:250/255,green:248/255,blue:244/255,alpha:1).setFill()
+NSMakeRect(965,432,195,185).fill()
+NSImage(contentsOfFile:root+"/assets/logo-transparent.png")!.draw(in:NSMakeRect(982,440,164,164))
 func text(_ s:String,_ weight:String,_ size:CGFloat,_ y:CGFloat,_ h:CGFloat){
  let p=NSMutableParagraphStyle();p.alignment = .right;p.baseWritingDirection = .rightToLeft
  let a:[NSAttributedString.Key:Any]=[.font:font(weight,size),.foregroundColor:NSColor(red:0.08,green:0.15,blue:0.12,alpha:1),.paragraphStyle:p]
